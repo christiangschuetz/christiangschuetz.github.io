@@ -16,14 +16,14 @@
 body{margin:0;background:var(--paper);color:var(--navy);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 .wrap{width:min(86%,1160px);margin:auto}
 header,nav,.actions,.profiles a{display:flex;align-items:center;flex-wrap:wrap;gap:12px 28px}
-header{justify-content:space-between;padding:21px 0;border-bottom:1px solid var(--line)}
+header nav{justify-content:center}
+header{justify-content:center;padding:21px 0;border-bottom:1px solid var(--line)}
 nav,.actions{font-size:15px;font-weight:550}
 a{color:inherit;text-decoration-color:#6da9a0;text-underline-offset:.26em}
-nav a,.brand,.paper,.button{text-decoration:none}
+nav a,.paper,.button{text-decoration:none}
 a:hover,summary:hover{color:var(--green);text-decoration:underline}
 :focus-visible{outline:3px solid #d58137;outline-offset:5px}
-.brand{font:bold 29px Georgia;letter-spacing:-2px}
-.brand span,small,summary,.paper b{color:var(--green)}
+small,summary,.paper b{color:var(--green)}
 .hero{display:grid;grid-template-columns:1fr min(23vw,302px);gap:6vw;align-items:center;padding:clamp(48px,5vw,82px) 0}
 img{display:block;width:100%;height:auto;border-radius:3px;box-shadow:9px 9px #cddfd9}
 small{display:block;font:bold 12px/1.6 Arial;letter-spacing:.14em;text-transform:uppercase}
@@ -51,14 +51,15 @@ details[open] summary{margin-bottom:16px}
 article{border-top:1px solid #59707a;padding-top:24px}
 article p{color:#deeaed;margin:0}
 h3{font-size:28px;margin:12px 0}
-#papers h2{margin-bottom:12px}
-#papers .name-note{max-width:none;margin:0 0 28px;font:italic 16px/1.55 Georgia,serif;color:#49616b}
+#papers h2{margin-bottom:36px}
+.hero .name-note{max-width:none;margin:9px 0 0;font:italic 16px/1.55 Georgia,serif;color:#49616b}
 .paper{display:grid;grid-template-columns:70px 1fr auto;gap:18px;padding:25px 0;border-top:1px solid var(--line);font-size:23px;line-height:1.28}
 .paper em,.paper b{display:block;font:normal 15px/1.5 Arial;letter-spacing:0;margin-top:7px}
 .paper em{color:#49616b}
 .paper small{padding-top:5px}
 .paper:last-of-type{margin-bottom:20px}
-#teaching h3{margin:0 0 10px;font-size:24px}
+#teaching .intro{font:italic 21px/1.5 Georgia,serif;color:#365463}
+#teaching h3{margin:0 0 7px;font:bold 18px/1.4 Arial,sans-serif;letter-spacing:0}
 #teaching p{margin-bottom:30px}
 #teaching,#leadership{border-top:1px solid var(--line)}
 dl{margin:0}dt{font-weight:bold}dd{margin:2px 0 22px}dd:last-child{margin:0}
@@ -89,7 +90,6 @@ h2{font-size:35px}
 </head>
 <body id="top">
 <header class="wrap">
-<a href="#top" class="brand" aria-label="Christian G. Schütz, home">CGS<span>.</span></a>
 <nav aria-label="Main"><a href="#bio">Biography</a><a href="#research">Research</a><a href="#papers">Publications</a><a href="#teaching">Teaching</a><a href="#leadership">Leadership</a><a href="#contact">Contact</a></nav>
 </header>
 <main>
@@ -99,6 +99,7 @@ h2{font-size:35px}
 <small>Addiction neuroscience &nbsp; / &nbsp; University of British Columbia</small>
 <h1>Christian G. Schütz</h1>
 <b>MD, PhD, MPH, FRCPC</b>
+<p class="name-note">Publications appear under Schütz, Schuetz and Schutz, with or without the middle initial G.</p>
 <p class="lead">Professor of Psychiatry · Clinician Scientist</p>
 <p>I study how addiction and other mental disorders interact, from the brain processes behind craving to the care people receive after leaving hospital.</p>
 <div class="actions"><a class="button" href="https://brainlab.med.ubc.ca/">B.R.A.I.N. Lab ↗</a>
@@ -127,7 +128,7 @@ h2{font-size:35px}
 <article><small>04</small><h3>Recovery after residential care</h3><p>Through ROAR Canada, we follow people receiving care for concurrent disorders. We study how sleep, daily routines and access to services relate to recovery after discharge.</p></article>
 </div></section></div>
 <section id="papers" class="wrap block"><h2>Selected publications</h2>
-<p class="name-note">Publications appear under Schütz, Schuetz and Schutz, with or without the middle initial G.</p>
+
 <a class="paper" href="https://doi.org/10.3390/jcm15083123"><small>2026</small><div>Concurrent (Dual) Disorder Management Guidelines: Systematic Review Update<em>Journal of Clinical Medicine</em></div><b>DOI ↗</b></a>
 <a class="paper" href="https://doi.org/10.1017/ipm.2025.10157"><small>2025</small><div>Addiction is a mental disorder within the mental health spectrum, and it matters<em>Irish Journal of Psychological Medicine</em></div><b>DOI ↗</b></a>
 <a class="paper" href="https://doi.org/10.1177/02698811241241394"><small>2024</small><div>Impact of patient-specific factors on clozapine metabolism in individuals with treatment-resistant schizophrenia or schizoaffective disorder<em>Journal of Psychopharmacology</em></div><b>DOI ↗</b></a>
@@ -135,12 +136,13 @@ h2{font-size:35px}
 <section id="teaching" class="wrap split">
 <div><h2>Teaching &amp; Mentorship</h2></div>
 <div>
-<h3>Graduate and postdoctoral supervision</h3>
-<p>I supervise master’s and doctoral students, postdoctoral fellows and clinician scientists. We work together to turn questions from clinical practice into studies of addiction and mental health.</p>
-<h3>Medical education</h3>
-<p>I teach medical students and psychiatry residents how to assess and treat substance use and other mental disorders together. We draw on clinical neuroscience to understand the choices patients face during recovery.</p>
-<h3>International education</h3>
-<p>Through invited lectures, workshops and continuing professional development, I discuss how clinicians in different health systems apply research findings to addiction care.</p>
+<p class="intro">My teaching and mentorship focus on addiction psychiatry, concurrent mental disorders, clinical neuroscience and the translation of research into clinical practice.</p>
+<h3>Graduate and Postdoctoral Supervision</h3>
+<p>Supervision of master's and doctoral students, postdoctoral fellows and clinician scientists pursuing interdisciplinary research in addiction and mental health.</p>
+<h3>Medical Education</h3>
+<p>Undergraduate and postgraduate medical education, psychiatry residency training and advanced clinical education in addiction psychiatry and concurrent disorders.</p>
+<h3>International Education</h3>
+<p>Invited lectures, workshops and continuing professional development in addiction medicine, psychiatry and clinical neuroscience.</p>
 <a href="https://www.grad.ubc.ca/researcher/17292-schuetz">UBC graduate supervision profile ↗</a>
 </div>
 </section>
